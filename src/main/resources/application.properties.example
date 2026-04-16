@@ -1,0 +1,11 @@
+spring.datasource.url=YOUR_VALUE_HERE
+spring.datasource.username=YOUR_VALUE_HERE
+spring.datasource.password=YOUR_VALUE_HERE
+spring.datasource.driver-class-name=YOUR_VALUE_HERE
+spring.jpa.hibernate.ddl-auto=YOUR_VALUE_HERE
+spring.jpa.show-sql=YOUR_VALUE_HERE
+spring.jpa.properties.hibernate.dialect=YOUR_VALUE_HERE
+jwt.secret=YOUR_VALUE_HERE
+jwt.expiration=YOUR_VALUE_HERE
+judge0.api.url=YOUR_VALUE_HERE
+judge0.api.key=YOUR_VALUE_HERE
